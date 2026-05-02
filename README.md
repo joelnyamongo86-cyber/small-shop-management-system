@@ -1,2 +1,13 @@
-# small-shop-management-system
-Small Shop Management System developed using Microsoft Access and VBA to help small businesses manage inventory, sales, suppliers, customers, and reports efficiently. The system automates stock updates, sales tracking, and business reporting to improve accuracy, reduce manual work, and support decision-making.
+# Small Shop Management System
+
+A Microsoft Access database system for managing inventory, sales, suppliers, and reports.
+
+## Features
+- Inventory management
+- Sales tracking
+- Supplier management
+- Profit analysis
+
+## Technologies
+- Microsoft Access
+- VBA
